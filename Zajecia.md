@@ -2,6 +2,8 @@
 
 ### Operatory
 
+* [Operator Overloading Guidelines](http://courses.cms.caltech.edu/cs11/material/cpp/donnie/cpp-ops.html)
+
 Zaimplementuj metody klasy o następującym interfejsie, reprezentującej liczby wymierne
 
 ```c++
@@ -38,9 +40,7 @@ było
 32 / 64
 ```
 
-### Abstrakcyjne klasy bazowe
-
-## ABC - Abstract Base Class (interfejs, abstrakcyjna klasa bazowa)
+### ABC - Abstract Base Class (interfejs, abstrakcyjna klasa bazowa)
 
 Zaprojektujemy klasy, których obiekty reprezentować będą figury geometryczne dobrze znane ze szkoły - koła, okręgi, trójkąty, czworokąty, prostokąty, kwadraty, deltoidy i inne.
 
