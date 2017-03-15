@@ -1,4 +1,4 @@
-## Trzecie zajęcia - 15 marca 2017
+## <a name="z3"></a> Trzecie zajęcia - 15 marca 2017
 
 ### Operatory
 
@@ -174,7 +174,7 @@ int main(int argc, char ** argv)
 
 ```
 
-## Drugie zajęcia - 8 marca 2017
+## <a name="z2"></a> Drugie zajęcia - 8 marca 2017
 
 - Klasy - prezentacja
 
@@ -346,7 +346,7 @@ int main()
 
 Powyższy kod po uzupełnieniu i wykonaniu dla punktów (1,0,0), (0,1,0), (0,0,1) powinien wypisać 0.866025 (jest to trójkąt równoboczny o boku długości pierwiastek z dwóch).
 
-## Pierwsze zajęcia - 1 marca 2017
+## <a name="z1"></a> Pierwsze zajęcia - 1 marca 2017
 
 Przed następnymi zajęciami każdy z Państwa powinien wykonać następujące czynności (z czego większość prawdopodobnie została wykonana podczas zajęć).
 
