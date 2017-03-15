@@ -8,9 +8,9 @@ Zaimplementuj metody klasy o następującym interfejsie, reprezentującej liczby
 
 ```c++
 class Ulamek {
-  int l, m; // licznik , mianownik Ulamek ();
-
+  int l, m; // licznik , mianownik 
 public:
+  Ulamek ();
   Ulamek(int _l, int _m);
   Ulamek& operator+=(const Ulamek &w);
   Ulamek operator+(const Ulamek &w);
