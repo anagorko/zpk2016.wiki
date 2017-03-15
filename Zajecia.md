@@ -146,6 +146,34 @@ int main()
 
 Powyższy kod zakłada, że dla klas Point i Square został zaimplementowany operator<<.
 
+### Zadanie
+
+Dopisz do pliku `figures.cpp` klasy Circle i Line implementujące interfejs Figure tak, by kod kompilował się z następującą funkcją `main`.
+
+```c++
+int main(int argc, char ** argv)
+{
+    Figure* f = new Square(Point(10.0, 20.0), 30.0);
+    Figure* g = new Point(-5.0, 15.0);
+
+    cout << *f << " ma pole " << f -> area() << endl;
+    cout << *g << " ma pole " << g -> area() << endl;
+
+    // Napisz klasy Circle i Line powyżej tak, by poniższy kod się kompilował
+
+    Figure* c = new Circle(Point(40.0, 50.0), 5.0);
+    c -> translate(10.0, 5.0);
+    c -> rotate(0.5);
+    cout << *c << endl;
+
+    Figure* l = new Line(Point(5.0, 7.0), Point(3.0, 2.0));
+    l -> rotate(-0.2);
+    l -> translate(3.0, 5.0);
+    cout << *l << endl;    
+}
+
+```
+
 ## Drugie zajęcia - 8 marca 2017
 
 - Klasy - prezentacja
