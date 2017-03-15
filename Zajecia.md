@@ -107,7 +107,7 @@ public:
     double getY() const { return y; }
 };
 
-class Square : public Figure, public Shape
+class Square : public Figure
 {
     Point a,b,c,d;
         
