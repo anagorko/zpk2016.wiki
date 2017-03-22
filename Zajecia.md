@@ -70,7 +70,7 @@ program powinien wypisać
 
 ### Zadanie domowe
 
-Zaprojektuj i zaimplementuj strukturę klasę, której obiekty reprezentują listy jedno / dwukierunkowe.
+Zaprojektuj i zaimplementuj strukturę klasę, której obiekty reprezentują elementy listy dwukierunkowej.
 
 ## <a name="z3"></a> Trzecie zajęcia - 15 marca 2017
 
