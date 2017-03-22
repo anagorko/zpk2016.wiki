@@ -29,6 +29,8 @@ public:
 * Kalkulator działający w odwrotnej notacji polskiej
 
 ```c++
+#include<stdlib.h>
+
 int main()
 {
     Stack s;
@@ -54,7 +56,7 @@ int main()
         } else if (token == "=") {
             cout << s.top() << endl;
         } else {
-            s.push(stof(token));
+            s.push(atof(token.c_str()));
         }
     }
 }
