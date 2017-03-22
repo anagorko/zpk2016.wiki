@@ -15,14 +15,14 @@ class Stack
     Element* t;
     
 public:
-    Stack();
-    ~Stack();
+    Stack();    // inicjalizuje pusty stos
+    ~Stack();   // kasuje wszystkie elementy
     
-    float pop();
-    float top();
+    void pop();   // kasuje gorny element stosu
+    float top();  // zwraca wartosc na gorze stosu
     
-    bool empty();
-    void push(float);
+    bool empty();     // true = stos jest pusty
+    void push(float); // umieszcza wartosc na wierzcholku stosu
 };
 ```
 
@@ -40,15 +40,15 @@ int main()
         if (token == "+") {
             float l, r;
             
-            r = s.pop();
-            l = s.pop();
+            r = s.top(); s.pop();
+            l = s.top(); s.pop();
             
             s.push(l + r);
         } else if (token == "*") {
             float l, r;
             
-            r = s.pop();
-            l = s.pop();
+            r = s.top(); s.pop();
+            l = s.top(); s.pop();
             
             s.push(l * r);
         } else if (token == "=") {
