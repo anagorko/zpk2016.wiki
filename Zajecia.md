@@ -9,7 +9,7 @@ class Stack
     struct Element
     {
         Element* prev;
-        int value;
+        float value;
     };
 
     Element* t;
