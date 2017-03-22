@@ -1,3 +1,77 @@
+## <a name="z4"></a> Czwarte zajęcia - 22 marca 2017
+
+* Sterta i stos; zmienne lokalne, pamięć alokowana i zwalniana dynamicznie; `new` i `delete`; wskaźniki; dereferencja
+* Struktura danych: stos (liczb całkowitych)
+
+```c++
+class Stack
+{
+    struct Element
+    {
+        Element* prev;
+        int value;
+    };
+
+    Element* t;
+    
+public:
+    Stack();
+    ~Stack();
+    
+    float pop();
+    float top();
+    
+    bool empty();
+    void push(float);
+};
+```
+
+* Kalkulator działający w odwrotnej notacji polskiej
+
+```c++
+int main()
+{
+    Stack s;
+    
+    while (!cin.eof()) {
+        string token;
+        cin >> token;
+        
+        if (token == "+") {
+            float l, r;
+            
+            r = s.pop();
+            l = s.pop();
+            
+            s.push(l + r);
+        } else if (token == "*") {
+            float l, r;
+            
+            r = s.pop();
+            l = s.pop();
+            
+            s.push(l * r);
+        } else if (token == "=") {
+            cout << s.top() << endl;
+        } else {
+            s.push(stof(token));
+        }
+    }
+}
+```
+
+Test przykładowy: po wpisaniu z konsoli
+
+> 2 3 + 4 * =
+
+program powinien wypisać
+
+> 20
+
+### Zadanie domowe
+
+Zaprojektuj i zaimplementuj strukturę klasę, której obiekty reprezentują listy jedno / dwukierunkowe.
+
 ## <a name="z3"></a> Trzecie zajęcia - 15 marca 2017
 
 ### Operatory
