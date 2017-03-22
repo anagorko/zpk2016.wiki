@@ -1,6 +1,6 @@
 ## <a name="z4"></a> Czwarte zajęcia - 22 marca 2017
 
-* Sterta i stos; zmienne lokalne, pamięć alokowana i zwalniana dynamicznie; `new` i `delete`; wskaźniki; dereferencja
+* Sterta i stos; zmienne lokalne, pamięć alokowana i zwalniana dynamicznie; `new` i `delete`; wskaźniki; dereferencja; przekazanie argumentu przez wartość i przez zmienną
 * Struktura danych: stos (liczb całkowitych)
 
 ```c++
