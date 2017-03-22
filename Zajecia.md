@@ -6,10 +6,11 @@
 ```c++
 class Stack
 {
-    struct Element
+    class Element
     {
-        Element* prev;
-        float value;
+        public:
+            Element* prev;
+            float value;
     };
 
     Element* t;
