@@ -1,3 +1,9 @@
+## <a name="z5"></a> Piąte zajęcia - 5 kwietnia 2017
+
+### Polimorfizm
+
+### Projekt - zaprojektuj i zaimplementuj własną klasę
+
 ## <a name="z4"></a> Czwarte zajęcia - 22 marca 2017
 
 * Sterta i stos; zmienne lokalne, pamięć alokowana i zwalniana dynamicznie; `new` i `delete`; wskaźniki; dereferencja; przekazanie argumentu przez wartość i przez zmienną
