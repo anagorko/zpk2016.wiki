@@ -175,6 +175,21 @@ public:
 };
 
 void div(const Polynomial &W, const Polynomial &P, Polynomial &Q, Polynomial &R);
+
+int main()
+{
+    Polynomial p, q;
+
+    p.setA(2,3); p.setA(1,4); p.setA(0,-5);
+    cout << p << endl;                         // wypisuje 3x^2 + 4x -5
+
+    q.setA(1,2); q.setA(0,3);
+    cout << q << endl;                         // wypisuje 2x + 3
+
+    // wypisuje (3x^2+4x-5)*(2x+3)=6x^3 + 17x^2 + 2x - 15
+    cout << "(" << p << ")*("<<q<<")="<<(p*q)<<endl;
+}
+
 ```
 * [Klasa vector](http://cpp0x.pl/kursy/Kurs-STL-C++/Kontener-tablicy-std-vector/119)
 
