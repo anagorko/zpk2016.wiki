@@ -148,9 +148,7 @@ Zaimplementuj metody poniższej klasy
 class Polynomial
 {
     vector<double> a;
-    
-    double findRoot(double, double);
-    
+      
 public:
     Polynomial();
 
