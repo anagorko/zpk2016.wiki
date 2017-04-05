@@ -178,7 +178,7 @@ public:
 
 void div(const Polynomial &W, const Polynomial &P, Polynomial &Q, Polynomial &R);
 ```
-
+* [Klasa vector](http://cpp0x.pl/kursy/Kurs-STL-C++/Kontener-tablicy-std-vector/119)
 
 ## <a name="z4"></a> Czwarte zajęcia - 22 marca 2017
 
