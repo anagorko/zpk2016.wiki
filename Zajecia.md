@@ -1,8 +1,6 @@
-## <a name="z6"></a> Szóste zajęcia - 12 kwietnia 2017
+# <a name="z6"></a> Szóste zajęcia - 12 kwietnia 2017
 
 ## Stałe - modyfikator `const`
-
-## Stałe
 
 ### Stałe zmienne :)
 
@@ -60,7 +58,7 @@ const Point originPoint();
 Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
 
 
-## <a name="z5"></a> Piąte zajęcia - 5 kwietnia 2017
+# <a name="z5"></a> Piąte zajęcia - 5 kwietnia 2017
 
 ### Polimorfizm
 
@@ -255,7 +253,7 @@ int main()
 ```
 * [Klasa vector](http://cpp0x.pl/kursy/Kurs-STL-C++/Kontener-tablicy-std-vector/119)
 
-## <a name="z4"></a> Czwarte zajęcia - 22 marca 2017
+# <a name="z4"></a> Czwarte zajęcia - 22 marca 2017
 
 * Sterta i stos; zmienne lokalne, pamięć alokowana i zwalniana dynamicznie; `new` i `delete`; wskaźniki; dereferencja; przekazanie argumentu przez wartość i przez zmienną
 * Struktura danych: stos (liczb całkowitych)
@@ -332,7 +330,7 @@ program powinien wypisać
 
 Zaprojektuj i zaimplementuj strukturę klasę, której obiekty reprezentują elementy listy dwukierunkowej.
 
-## <a name="z3"></a> Trzecie zajęcia - 15 marca 2017
+# <a name="z3"></a> Trzecie zajęcia - 15 marca 2017
 
 ### Operatory
 
@@ -508,7 +506,7 @@ int main(int argc, char ** argv)
 
 ```
 
-## <a name="z2"></a> Drugie zajęcia - 8 marca 2017
+# <a name="z2"></a> Drugie zajęcia - 8 marca 2017
 
 - Klasy - prezentacja
 
