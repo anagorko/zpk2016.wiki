@@ -57,6 +57,149 @@ const Point originPoint();
 
 Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
 
+## Technikalia
+
+### Zapis i odczyt danych z pliku
+
+```c++
+#include<iostream>
+#include<fstream>
+using namespace std;
+
+int main(int argc, char* argv[])
+{
+	// Otwarcie pliku i wypisanie zawartości linijka po linijce
+	fstream f;
+	string l;
+	int i = 0;
+
+	f.open("test1.txt", ios::in);
+
+	if (!f.is_open()) {
+		cout << "Nie mogłem otworzyć pliku test1.txt" << endl;
+		return 1;
+	}
+
+	while (getline(f,l)) {
+		i++;
+		cout << "Linia " << i << ": " << l << endl;
+	}
+	f.close();
+
+	return 0;
+}
+```
+
+```c++
+#include<iostream>
+#include<fstream>
+using namespace std;
+
+int main(int argc, char* argv[])
+{
+	// Zapis danych do pliku bez zamazywania zawartości
+	fstream f;
+
+	f.open("test2.txt", ios::out | ios::app);
+
+	if (!f.is_open()) {
+		cout << "Nie mogłem otworzyć pliku test2.txt" << endl;
+		return 1;
+	}
+
+	for (int i = 1; i <= 10; i++) {
+		f << i << " ";
+	}
+	f << endl;
+
+	f.close();
+
+	return 0;
+}
+```
+
+```c++
+#include<iostream>
+#include<fstream>
+#include<vector>
+using namespace std;
+
+class Ulamek {
+	int p,q;
+public:
+	Ulamek(int _p, int _q) : p(_p), q(_q) {}
+	Ulamek() : Ulamek(0,1) {}
+
+	Ulamek& operator*=(const Ulamek& rhs) {
+		p = p * rhs.p;
+		q = q * rhs.q;
+
+		return *this;
+	}
+
+	friend ostream& operator<<(ostream&, const Ulamek&);
+	friend istream& operator>>(istream&, Ulamek&);
+};
+
+ostream& operator<<(ostream& os, const Ulamek& u) {
+	return os << u.p << "/" << u.q;
+}
+
+istream& operator>>(istream& is, Ulamek& u) {
+	is >> u.p;
+	char tmp; is >> tmp;
+	is >> u.q;
+
+	return is;
+}
+
+int main(int argc, char* argv[])
+{
+	fstream f;
+
+	// Czytanie danych
+	f.open("test3.txt", ios::in);
+	if (!f.is_open()) {
+		cout << "Nie mogłem otworzyć pliku test3.txt do odczytu: tworzę nowy plik." << endl;
+
+		f.open("test3.txt", ios::out | ios::trunc);
+		if (!f.is_open()) {
+			cout << "Nie mogłem utworzyć pliku test3.txt" << endl;
+			return 1;
+		}
+	}
+
+	vector<Ulamek> dane;
+	Ulamek tmp;
+	while (f >> tmp) {
+		dane.push_back(tmp);
+	}
+	f.close();
+
+	cout << "Liczba odczytanych obiektów: " << dane.size() << "." << endl;
+
+	// Modyfikacja danych
+	for (Ulamek &u: dane) { // uwaga na konstrukcję pętli for i referencję
+		u *= Ulamek(3,4);
+	}
+	dane.push_back(Ulamek(1,2));
+
+	// Zapisanie danych
+	f.open("test3.txt", ios::out);
+	if (!f.is_open()) {
+
+		cout << "Nie mogłem otworzyć pliku test3.txt do zapisu" << endl;
+		return 1;
+	}
+	for (const Ulamek& u: dane) {
+		f << u << endl;
+	}
+	f.close();
+
+	return 0;
+}
+```
+
 ## Sortowanie
 
 ### Jak działają algorytmy sortowania?
@@ -67,12 +210,6 @@ Sortowanie bąbelkowe, sortowanie szybkie, sortowanie przez scalanie - zasady dz
 
 * Operator <
 * Funkcja `sort`
-
-## Zapis i odczyt danych z pliku
-
-```c++
-// TODO
-```
 
 ## Projekt "Simple Address Book"
 
