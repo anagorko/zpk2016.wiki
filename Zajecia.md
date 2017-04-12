@@ -617,21 +617,22 @@ ostream& operator<<(ostream& os, const Polynomial& p) {
 	for (int i = p.deg(); i >= 0; i--) {
 		if (!first) {
 			if (p.getA(i) < 0) {
-				cout << " - " << (-p.getA(i));
+				os << " - " << (-p.getA(i));
 			} else {
-				cout << " + " << p.getA(i);
+				os << " + " << p.getA(i);
 			}
 		} else {
-			cout << p.getA(i);
+			os << p.getA(i);
 		}
 		first = false;
 		if (i > 1) {
-			cout << "x^" << i;
+			os << "x^" << i;
 		} else if (i == 1) {
-			cout << "x";
+			os << "x";
 		} else {
 		}
 	}
+	return os;
 }
 
 void div(const Polynomial &W, const Polynomial &P, Polynomial &Q, Polynomial &R);
