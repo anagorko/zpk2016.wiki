@@ -61,6 +61,8 @@ Obiekt zwrócony przez funkcję originPoint() nie może być modyfikowany.
 
 ### Zapis i odczyt danych z pliku
 
+#### Odczyt linijka po linijce
+
 ```c++
 #include<iostream>
 #include<fstream>
@@ -90,6 +92,8 @@ int main(int argc, char* argv[])
 }
 ```
 
+#### Zapis na końcu pliku
+
 ```c++
 #include<iostream>
 #include<fstream>
@@ -117,6 +121,8 @@ int main(int argc, char* argv[])
 	return 0;
 }
 ```
+
+#### Odczytanie, modyfikacja i zapis z powrotem
 
 ```c++
 #include<iostream>
@@ -208,8 +214,95 @@ Sortowanie bąbelkowe, sortowanie szybkie, sortowanie przez scalanie - zasady dz
 
 ### Implementacja sortowania w STL
 
-* Operator <
-* Funkcja `sort`
+```c++
+#include<iostream>
+#include<fstream>
+#include<vector>
+#include<algorithm>
+using namespace std;
+
+class Ulamek {
+	int p,q;
+public:
+	Ulamek(int _p, int _q) : p(_p), q(_q) {}
+	Ulamek() : Ulamek(0,1) {}
+
+	Ulamek& operator*=(const Ulamek& rhs) {
+		p = p * rhs.p;
+		q = q * rhs.q;
+
+		return *this;
+	}
+
+	friend ostream& operator<<(ostream&, const Ulamek&);
+	friend istream& operator>>(istream&, Ulamek&);
+
+	bool operator<(const Ulamek& rhs) const {
+		return p * rhs.q < rhs.p * q;
+	}
+};
+
+ostream& operator<<(ostream& os, const Ulamek& u) {
+	return os << u.p << "/" << u.q;
+}
+
+istream& operator>>(istream& is, Ulamek& u) {
+	is >> u.p;
+	char tmp; is >> tmp;
+	is >> u.q;
+
+	return is;
+}
+
+int main(int argc, char* argv[])
+{
+	fstream f;
+
+	// Czytanie danych
+	f.open("dane.txt", ios::in);
+	if (!f.is_open()) {
+		cout << "Nie mogłem otworzyć pliku dane.txt do odczytu." << endl;
+		return 1;
+	}
+
+	vector<Ulamek> dane;
+	Ulamek tmp;
+	while (f >> tmp) {
+		dane.push_back(tmp);
+	}
+	f.close();
+
+	cout << "Liczba odczytanych obiektów: " << dane.size() << "." << endl;
+
+	cout << "Przed sortowaniem: ";
+	for (const Ulamek &u: dane) {
+		cout << u << " ";
+	}
+	cout << endl;
+
+	sort(dane.begin(), dane.end());
+
+	cout << "Po sortowaniu: ";
+	for (const Ulamek &u: dane) {
+		cout << u << " ";
+	}
+	cout << endl;
+	
+	return 0;
+}
+```
+
+Dla pliku `dane.txt`
+```
+0/1 2/3 2/1 5/2 1/1
+```
+
+Wynikiem działania programu jest
+```
+Liczba odczytanych obiektów: 5.
+Przed sortowaniem: 0/1 2/3 2/1 5/2 1/1 
+Po sortowaniu: 0/1 2/3 1/1 2/1 5/2 
+```
 
 ## Projekt "Simple Address Book"
 
