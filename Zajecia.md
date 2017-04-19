@@ -60,6 +60,51 @@ istream& operator>>(istream& is, Person& p)
 
 ### Przykładowa sesja z programem
 
+```
+Podaj nazwę książki adresowej: test
+
+Odczytałem 0 rekordów.
+? add
+Podaj imie: Andrzej
+Podaj nazwisko: Nagórko
+Podaj telefon: 
+Podaj email: 
+? add
+Podaj imie: Monika
+Podaj nazwisko: Nagórko
+Podaj telefon: 
+Podaj email: 
+? add
+Podaj imie: Franciszek
+Podaj nazwisko: Nagórko
+Podaj telefon: 
+Podaj email: 
+? list
+1: Andrzej Nagórko  
+2: Monika Nagórko  
+3: Franciszek Nagórko  
+? sort name
+? list
+1: Andrzej Nagórko  
+3: Franciszek Nagórko  
+2: Monika Nagórko  
+? modify 1
+Podaj imie: [Andrzej] 
+Podaj nazwisko: [Nagórko] 
+Podaj telefon: 
+Podaj email: amn@...
+? list
+1: Andrzej Nagórko  amn@...
+3: Franciszek Nagórko  
+2: Monika Nagórko  
+? remove 1
+? list
+3: Franciszek Nagórko  
+2: Monika Nagórko  
+? quit
+Zapisałem 2 rekordy.
+```
+
 ### Fragment funkcji main
 
 ```c++
