@@ -1,5 +1,11 @@
 # <a name="z7"></a> Siódme zajęcia - 19 kwietnia 2017
 
+## Algorytmy sortujące
+
+* Sortowanie bąbelkowe: czas kwadratowy
+* Sortowanie szybkie: oczekiwany czas liniowo-logarytmiczny
+* Sortowanie przez scalanie: czas liniowo-logarytmiczny
+
 ## Projekt "Simple Address Book" - ciąg dalszy
 
 ### Klasa `Person`
