@@ -1,3 +1,120 @@
+# <a name="z7"></a> Siódme zajęcia - 19 kwietnia 2017
+
+## Projekt "Simple Address Book" - ciąg dalszy
+
+### Klasa `Person`
+
+```c++
+class Person
+{
+	string name, surname, phone, email;
+	int id;
+
+public:
+	Person() {}
+
+	void setName(string _name) { name = _name; }
+	void setSurname(string _surname) { surname = _surname; }
+	void setPhone(string _phone) { phone = _phone; }
+	void setEmail(string _email) { email = _email; }
+	void setId(int _id) { id = _id; }
+
+	string getName() const { return name; }
+	string getSurname() const { return surname; }
+	string getPhone() const { return phone; }
+	string getEmail() const { return email; }
+	int getId() const { return id; }
+
+	bool operator<(Person& p) {
+		return name < p.name;
+	}
+
+	friend ostream& operator<<(ostream&, const Person&);
+	friend istream& operator>>(istream&, Person&);
+};
+
+ostream& operator<<(ostream& os, const Person& p) 
+{
+	return os << p.id << endl << p.name << endl << p.surname << endl << p.phone << endl << p.email << endl;
+}
+
+istream& operator>>(istream& is, Person& p) 
+{
+	is >> p.id;
+	string tmp; getline(is, tmp);
+
+	getline(is, p.name);
+	getline(is, p.surname);
+	getline(is, p.phone);
+	getline(is, p.email);
+
+	return is;
+}
+```
+
+### Przykładowa sesja z programem
+
+### Fragment funkcji main
+
+```c++
+int main(int argc, char* argv[])
+{
+	string filename;
+
+	cout << "Podaj nazwę książki adresowej: "; 
+	cin >> filename;
+
+	Addressbook a;
+	a.read(filename);
+
+	cout << endl << "Odczytałem " << a.getAll().size() << " " << rekord(a.getAll().size()) << "." << endl;
+
+	while(true) {
+		string cmd;
+
+		cout << "? "; cin >> cmd;
+
+		if (cmd == "list") {
+                        // ...
+		} else if (cmd == "add") {
+                        // ...
+		} else if (cmd == "modify") {
+			int id;
+			cin >> id;
+			Person &r = a.get(id);
+			askForData(r);
+		} else if (cmd == "remove") {
+                        // ...
+		} else if (cmd == "quit") {
+			break;
+		} else if (cmd == "sort") {
+			string tmp; getline(cin,tmp);
+			if (tmp == "" || tmp == " name") {
+				sort(a.getAll().begin(), a.getAll().end());
+			} else if (tmp == " surname") {
+				sort(a.getAll().begin(), a.getAll().end(), 
+					[](Person &l, Person &r) { return l.getSurname() <  r.getSurname(); });
+			} else if (tmp == " phone") {
+                                // ...
+			} else if (tmp == " email") {
+                                // ...
+			} else {
+				cout << "Nieznany parametr: " << tmp << " (dopuszczalne: name, surname, phone, email)"<< endl;
+			}
+		} else {
+			cout << "Podaj instrukcję: list, add, modify, remove, sort, quit" << endl;
+		}
+
+	}
+
+	a.write(filename);
+
+	cout << "Zapisałem " << a.getAll().size() << " " << rekord(a.getAll().size()) << "." << endl;
+
+	return 0;
+}
+```
+
 # <a name="z6"></a> Szóste zajęcia - 12 kwietnia 2017
 
 ## Stałe - modyfikator `const`
