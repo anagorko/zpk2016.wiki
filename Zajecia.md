@@ -4,6 +4,8 @@
 
 * [Instalacja](https://raw.githubusercontent.com/anagorko/zpk2014/master/z7/allegro_codeblocks.pdf)
 
+* [Przykłady](https://github.com/anagorko/zpk2016/tree/master/allegro)
+
 * Analiza programu. Uzupełnienie: [allegro primitives](https://www.allegro.cc/manual/5/primitives.html)
 
 ```c++
