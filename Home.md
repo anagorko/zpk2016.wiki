@@ -6,6 +6,7 @@
 
 ## Zajęcia
 
+- [[26 kwietnia 2017|zajecia#z8]]
 - [[19 kwietnia 2017|zajecia#z7]]
 - [[12 kwietnia 2017|zajecia#z6]]
 - [[5 kwietnia 2017|zajecia#z5]]
