@@ -117,7 +117,7 @@ public:
 	string getEmail() const { return email; }
 	int getId() const { return id; }
 
-	bool operator<(Person& p) {
+	bool operator<(const Person& p) const {
 		return name < p.name;
 	}
 
@@ -125,12 +125,12 @@ public:
 	friend istream& operator>>(istream&, Person&);
 };
 
-ostream& operator<<(ostream& os, const Person& p) 
+ostream& operator<<(ostream& os, const Person& p)
 {
 	return os << p.id << endl << p.name << endl << p.surname << endl << p.phone << endl << p.email << endl;
 }
 
-istream& operator>>(istream& is, Person& p) 
+istream& operator>>(istream& is, Person& p)
 {
 	is >> p.id;
 	string tmp; getline(is, tmp);
@@ -147,7 +147,7 @@ class Addressbook
 {
 	vector<Person> p;
 
-	int getFreeId() 
+	int getFreeId()
 	{
 		int max_id = 0;
 		for (auto &r: p) {
@@ -224,19 +224,19 @@ void askForData(Person &p)
 	string tmp;
 	getline(cin,tmp);
 
-	cout << "Podaj imie: "; 
+	cout << "Podaj imie: ";
 	if (p.getName() != "") { cout << "[" << p.getName() << "] "; }
 	getline(cin,tmp); if (tmp != "") { p.setName(tmp); }
 
-	cout << "Podaj nazwisko: "; 
+	cout << "Podaj nazwisko: ";
 	if (p.getSurname() != "") { cout << "[" << p.getSurname() << "] "; }
 	getline(cin,tmp); if (tmp != "") { p.setSurname(tmp); }
 
-	cout << "Podaj telefon: "; 
+	cout << "Podaj telefon: ";
 	if (p.getPhone() != "") { cout << "[" << p.getPhone() << "] "; }
 	getline(cin,tmp); if (tmp != "") { p.setPhone(tmp); }
 
-	cout << "Podaj email: "; 
+	cout << "Podaj email: ";
 	if (p.getEmail() != "") { cout << "[" << p.getEmail() << "] "; }
 	getline(cin,tmp); if (tmp != "") { p.setEmail(tmp); }
 }
@@ -245,7 +245,7 @@ int main(int argc, char* argv[])
 {
 	string filename;
 
-	cout << "Podaj nazwę książki adresowej: "; 
+	cout << "Podaj nazwę książki adresowej: ";
 	cin >> filename;
 
 	Addressbook a;
@@ -264,7 +264,7 @@ int main(int argc, char* argv[])
 
 			vector<Person>& p = a.getAll();
 			for (const auto &r: p) {
-				cout << r.getId() << ": " << r.getName() << " " << r.getSurname() << " " 
+				cout << r.getId() << ": " << r.getName() << " " << r.getSurname() << " "
 				     << r.getPhone() << " " << r.getEmail() << endl;
 			}
 
@@ -288,14 +288,14 @@ int main(int argc, char* argv[])
 			if (tmp == "" || tmp == " name") {
 				sort(a.getAll().begin(), a.getAll().end());
 			} else if (tmp == " surname") {
-				sort(a.getAll().begin(), a.getAll().end(), 
-					[](Person &l, Person &r) { return l.getSurname() <  r.getSurname(); });
+				sort(a.getAll().begin(), a.getAll().end(),
+					[](const Person &l, const Person &r) { return l.getSurname() <  r.getSurname(); });
 			} else if (tmp == " phone") {
-				sort(a.getAll().begin(), a.getAll().end(), 
-					[](Person &l, Person &r) { return l.getPhone() <  r.getPhone(); });
+				sort(a.getAll().begin(), a.getAll().end(),
+					[](const Person &l, const Person &r) { return l.getPhone() <  r.getPhone(); });
 			} else if (tmp == " email") {
-				sort(a.getAll().begin(), a.getAll().end(), 
-					[](Person &l, Person &r) { return l.getEmail() <  r.getEmail(); });
+				sort(a.getAll().begin(), a.getAll().end(),
+					[](const Person &l, const Person &r) { return l.getEmail() <  r.getEmail(); });
 			} else {
 				cout << "Nieznany parametr: " << tmp << " (dopuszczalne: name, surname, phone, email)"<< endl;
 			}
