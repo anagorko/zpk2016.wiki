@@ -1,3 +1,7 @@
+# <a name="z9"></a> Dziewiąte zajęcia - 10 maja 2017
+
+* Omówienie tematów projektów
+
 # <a name="z8"></a> Ósme zajęcia - 26 kwietnia 2017
 
 #### Biblioteka Allegro - podstawy
