@@ -37,7 +37,7 @@
 
     - j.w., ale bryły ze ścianami
 
-* Flashcard Application (K. Kowalczuk)  
+* Flashcard Application
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
@@ -73,3 +73,6 @@
     - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
 
 * Graph war 
+
+* Tower Defense (P. Kurek)
+
