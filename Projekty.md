@@ -115,3 +115,7 @@
 * Multiple Imputation
 
   - M. Nasiński
+
+* Frogger
+
+  - K. Pomianowska, M. Sobierański
