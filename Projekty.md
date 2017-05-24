@@ -7,6 +7,7 @@
 
   - R. Przybysz, A. Jaszczyńska: ?
   - W. Osuch, D. Iwanowski: rózne warianty (wybór na ekranie początkowym); edytor pozycji (też predefiniowane kształty); symulacja
+  - M. Buduła: 4/8 sąsiadów (do wyboru); interfejs: stop, start, prędkość, edytor, predefiniowane kształty
 
 * Mrówka Langtona 
 
