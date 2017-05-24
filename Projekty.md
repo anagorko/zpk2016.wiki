@@ -55,7 +55,8 @@
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
   - W. Snarski: w formie quizu; dane w pliku tekstowym; dwa tryby: nauka słówek; sprawdzanie znajomości
-  - K. Kokoszka: rozpoznawanie postaci; zestaw pytań przypisany do postaci, w formie quizu (test wyboru); ocena na końcu
+  - K. Kokoszka: rozpoznawanie postaci; zestaw pytań przypisany do postaci, w formie quizu (test wyboru); ocena na końcu  
+  - Ł. Wiślicki: powtórki na podstawie rang; dane w plikach tekstowych; statystyki
 
 * 2048
 
@@ -120,3 +121,7 @@
 * Frogger
 
   - K. Pomianowska, M. Sobierański
+
+* Symulacja
+
+  - M. Dąbrowski: -1/0/+1
