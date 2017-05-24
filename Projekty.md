@@ -53,10 +53,12 @@
 
 * 2048
 
-    - [2048](https://gabrielecirulli.github.io/2048/)
+    - [2048](https://gabrielecirulli.github.io/2048/) 
 
  - J. Kois
  - K. Liszewska: tabela wyników zapisywana na dysku, ekran początkowy
+ - A. Czerwiński: tabela wyników zapisywana na dysku, ekran początkowy
+ - M. Cieślik: ?
 
 * Flappy Bird 
 
