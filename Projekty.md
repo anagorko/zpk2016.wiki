@@ -6,6 +6,7 @@
     - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
 
   - R. Przybysz, A. Jaszczyńska: ?
+  - W. Osuch, D. Iwanowski: rózne warianty (wybór na ekranie początkowym); edytor pozycji (też predefiniowane kształty); symulacja
 
 * Mrówka Langtona 
 
