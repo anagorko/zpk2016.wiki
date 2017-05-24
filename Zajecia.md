@@ -14,7 +14,7 @@ Konsultacje odbędą się na wydziale MIM UW w pokoju 5460.
 
 Termin egzaminu to 14 czerwca (środa), w godz. 16-19.
 
-Na stronie [[egzamin]] znajdą Państwo wymagania egzaminacyjne.
+Na [[odpowiedniej stronie|egzamin]] znajdą Państwo wymagania egzaminacyjne.
 
 ## Projekt - Dynablaster
 
