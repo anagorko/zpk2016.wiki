@@ -11,6 +11,8 @@
 
     - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
+  - T. Winiarski: edytor pozycji początkowej; pauza, szybkość; na torusie
+
 * Symulator fizyki 2D
   
     - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
