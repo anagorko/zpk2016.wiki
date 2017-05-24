@@ -20,6 +20,7 @@
   - J. Dalecka: edytor pozycji początkowej, skalowanie ekranu na życzenie
   - M. Daciuk: kilka mrówek, nie mogą wchodzić na to samo pole; edytor: lewy klawisz - białe/czarne pola; prawy klawisz - dodanie/usunięcie mrówki; skalowanie
   - E. Sosna: skalowalna plansza
+  - A. Krzepicka: więcej niż dwa kolory pól
 
 * Symulator fizyki 2D
   
