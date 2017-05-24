@@ -96,7 +96,9 @@
 
 * Graph war 
 
-* Tower Defense (P. Kurek)
+* Tower Defense 
+
+  - P. Kurek
 
 * Side scroller
 
