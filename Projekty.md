@@ -1,10 +1,11 @@
 ## Tematy projektów
 
-* Game of Life (2)
-
+* Game of Life (2) 
     - [Stephen Hawkings The Meaning of Life (John Conway's Game of Life segment)](https://www.youtube.com/watch?v=CgOcEZinQ2I)
     - [Symulator](http://www.bitstorm.org/gameoflife/)
     - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
+
+  - R. Przybysz, A. Jaszczyńska: ?
 
 * Mrówka Langtona 
 
@@ -21,7 +22,7 @@
     - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
 
 
-* Wykresy funkcji 2D  
+* Wykresy funkcji 2D 
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
 
@@ -29,7 +30,7 @@
  
     - [Przykład](https://www.google.pl/#q=sin(x)*cos(y))
 
-* Bryły w 3D
+* Bryły w 3D (M. Szczepankowska)
 
     - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
 
@@ -41,7 +42,7 @@
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
-* 2048 
+* 2048 (J. Kois)
 
     - [2048](https://gabrielecirulli.github.io/2048/)
 
@@ -68,7 +69,7 @@
 * Lazarus (2)
     - [Lazarus game](https://www.youtube.com/watch?v=XXHWNhzhGXc)
 
-* Tetris
+* Tetris 
 
     - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
 
