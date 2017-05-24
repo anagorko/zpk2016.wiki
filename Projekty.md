@@ -49,6 +49,8 @@
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
+  - W. Snarski: w formie quizu; dane w pliku tekstowym; dwa tryby: nauka słówek; sprawdzanie znajomości
+
 * 2048 (J. Kois)
 
     - [2048](https://gabrielecirulli.github.io/2048/)
