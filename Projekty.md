@@ -101,4 +101,6 @@
 
   - K. Kreczmer: jednoosobowe
 
+* Multiple Imputation
 
+  - M. Nasiński
