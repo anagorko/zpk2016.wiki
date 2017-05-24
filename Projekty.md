@@ -18,6 +18,7 @@
   - J. Niedźwiecka: jedna mrówka, możliwość oznaczenia pól czarnych; skalowanie planszy w miarę potrzeb
   - J. Dalecka: edytor pozycji początkowej, skalowanie ekranu na życzenie
   - M. Daciuk: kilka mrówek, nie mogą wchodzić na to samo pole; edytor: lewy klawisz - białe/czarne pola; prawy klawisz - dodanie/usunięcie mrówki; skalowanie
+  - E. Sosna: skalowalna plansza
 
 * Symulator fizyki 2D
   
@@ -52,6 +53,7 @@
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
   - W. Snarski: w formie quizu; dane w pliku tekstowym; dwa tryby: nauka słówek; sprawdzanie znajomości
+  - K. Kokoszka: rozpoznawanie postaci; zestaw pytań przypisany do postaci, w formie quizu (test wyboru); ocena na końcu
 
 * 2048
 
