@@ -23,6 +23,7 @@
     - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
     - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
 
+  - P. Malicki: fraktal Mandelbrota + zoom; paprotka/dywan Sierpińskiego (bez powiększania)
 
 * Wykresy funkcji 2D 
 
