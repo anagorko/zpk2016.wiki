@@ -51,9 +51,12 @@
 
   - W. Snarski: w formie quizu; dane w pliku tekstowym; dwa tryby: nauka słówek; sprawdzanie znajomości
 
-* 2048 (J. Kois)
+* 2048
 
     - [2048](https://gabrielecirulli.github.io/2048/)
+
+ - J. Kois
+ - K. Liszewska: tabela wyników zapisywana na dysku, ekran początkowy
 
 * Flappy Bird 
 
@@ -91,3 +94,9 @@
 * Side scroller
 
   - P. Kowalczyk: losowo generowane przeszkody; poziom trudności; rózne rodzaje przeszkód
+
+* Gra w statki
+
+  - K. Kreczmer: jednoosobowe
+
+
