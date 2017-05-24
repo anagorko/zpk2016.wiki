@@ -20,7 +20,7 @@ Na [[odpowiedniej stronie|egzamin]] znajdą Państwo wymagania egzaminacyjne.
 
 ```c++
 //
-// ZPK 2015
+// ZPK 2016
 //
 
 #include <allegro5/allegro.h>
@@ -800,6 +800,10 @@ int main(int argc, char ** argv)
 ## Projekt - Piano Tiles
 
 ```c++
+//
+// ZPK 2016
+//
+
 #include <MidiFile.h>
 #include <Options.h>
 #include <vector>
