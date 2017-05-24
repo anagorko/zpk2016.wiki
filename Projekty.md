@@ -13,6 +13,9 @@
     - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
   - T. Winiarski: edytor pozycji początkowej; pauza, szybkość; na torusie
+  - J. Niedźwiecka: jedna mrówka, możliwość oznaczenia pól czarnych; skalowanie planszy w miarę potrzeb
+  - J. Dalecka: edytor pozycji początkowej, skalowanie ekranu na życzenie
+  - M. Daciuk: kilka mrówek, nie mogą wchodzić na to samo pole; edytor: lewy klawisz - białe/czarne pola; prawy klawisz - dodanie/usunięcie mrówki; skalowanie
 
 * Symulator fizyki 2D
   
@@ -65,6 +68,8 @@
 * Sokoban (2)
     - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
 
+  - K. Sulbińska, P. Świderska: poziomy czytane z pliku
+
 * Arkanoid (2) 
 
 * Boulder Dash (2)
@@ -81,3 +86,6 @@
 
 * Tower Defense (P. Kurek)
 
+* Side scroller
+
+  - P. Kowalczyk: losowo generowane przeszkody; poziom trudności; rózne rodzaje przeszkód
