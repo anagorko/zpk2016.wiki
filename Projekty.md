@@ -91,6 +91,8 @@
 
     - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
 
+  - N. Stopyra: gra w tetrisa
+
 * Graph war 
 
 * Tower Defense (P. Kurek)
