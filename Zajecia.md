@@ -1,3 +1,17 @@
+# <a name="z10"></a> Dziesiąte zajęcia - 24 maja 2017
+
+## Projekty - terminy konsultacji
+
+Ustalam trzy dodatkowe terminy konsultacji w sprawach projektów:
+
+1. 25.05.2017 (czwartek), 12:15-13:45
+1. 1.06.2017 (czwartek), 12:15-13:45 
+1. 6.06.2017 (wtorek), 11:15-12:45
+
+Konsultacje odbędą się na wydziale MIM UW w pokoju 5460.
+
+## Projekt - Dynablaster
+
 # <a name="z9"></a> Dziewiąte zajęcia - 10 maja 2017
 
 * Omówienie tematów projektów
