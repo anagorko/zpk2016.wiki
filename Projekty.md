@@ -39,11 +39,13 @@
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
 
+  - M. Szczepankowska: wpisywanie formuły w ONP
+
 * Wykresy funkcji 3D (2)
  
     - [Przykład](https://www.google.pl/#q=sin(x)*cos(y))
 
-* Bryły w 3D (M. Szczepankowska)
+* Bryły w 3D 
 
     - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
 
