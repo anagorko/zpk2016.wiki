@@ -80,6 +80,8 @@
 * Lunar Lander 
     - [Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
 
+  J. Woźnica
+
 * Space Invaders 
 
 * Asteroids
@@ -132,4 +134,5 @@
 * Data Miner
 
   - H. Ratajczyk: dwa narzędzia: jedno do pobierania danych, drugie do przetwarzania; dane zapisywane w pliku o określonym formacie
+
 
