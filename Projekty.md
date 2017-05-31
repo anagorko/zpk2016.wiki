@@ -125,3 +125,8 @@
 * Symulacja
 
   - M. Dąbrowski: -1/0/+1
+
+* Data Miner
+
+  - H. Ratajczyk: dwa narzędzia: jedno do pobierania danych, drugie do przetwarzania; dane zapisywane w pliku o określonym formacie
+
