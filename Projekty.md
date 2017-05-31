@@ -7,7 +7,8 @@
 
   - R. Przybysz, A. Jaszczyńska: ?
   - W. Osuch, D. Iwanowski: rózne warianty (wybór na ekranie początkowym); edytor pozycji (też predefiniowane kształty); symulacja
-  - M. Buduła: 4/8 sąsiadów (do wyboru); interfejs: stop, start, prędkość, edytor, predefiniowane kształty  
+  - M. Duraj, M. Buduła: kilka kolorów; kilka predefiniowanych reguł (kiedy przeżywa, rodzi się (w jakim kolorze), w zależności od liczby sąsiadów w różnych kolorach); interfejs: stop, start, prędkość, edytor, predefiniowane kształty
+
   - W. Rybicka, M. Treugutt: rózne warianty (wybór na ekranie początkowym); edytor pozycji (też predefiniowane kształty); symulacja; więcej stanów niż dwa
   - E. Ziemak, A. Lewczuk: różne warianty zasad; start/stop/szybkość; rozszerzające się okno; edytor kształtu; predefiniowane kształty
 
