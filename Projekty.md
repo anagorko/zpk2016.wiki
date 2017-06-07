@@ -22,6 +22,7 @@
   - M. Daciuk: kilka mrówek, nie mogą wchodzić na to samo pole; edytor: lewy klawisz - białe/czarne pola; prawy klawisz - dodanie/usunięcie mrówki; skalowanie
   - E. Sosna: skalowalna plansza
   - A. Krzepicka: więcej niż dwa kolory pól
+  - K. Kreczmer: edytor pozycji początkowej; pauza, szybkość; na torusie
 
 * Symulator fizyki 2D
   
@@ -115,10 +116,6 @@
 * Side scroller
 
   - P. Kowalczyk: losowo generowane przeszkody; poziom trudności; rózne rodzaje przeszkód
-
-* Gra w statki
-
-  - K. Kreczmer: jednoosobowe
 
 * Multiple Imputation
 
