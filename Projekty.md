@@ -68,7 +68,7 @@
  - J. Kois
  - K. Liszewska: tabela wyników zapisywana na dysku, ekran początkowy
  - A. Czerwiński: tabela wyników zapisywana na dysku, ekran początkowy
- - M. Cieślik: ?
+ - M. Cieślik: cofanie ruchów, ekran początkowy z przyciskami
  - M. Krupska: City2048
 
 * Flappy Bird 
