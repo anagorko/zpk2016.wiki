@@ -7,6 +7,7 @@ Ustalam trzy dodatkowe terminy konsultacji dotyczących projektów:
 1. 25.05.2017 (czwartek), 12:15-13:45
 1. 1.06.2017 (czwartek), 12:15-13:45 
 1. 6.06.2017 (wtorek), 11:15-12:45
+1. 9.06.2017 (piątek), 12:15-13:45
 
 Konsultacje odbędą się na wydziale MIM UW w pokoju 5460.
 
