@@ -136,4 +136,6 @@
 
   - H. Ratajczyk: dwa narzędzia: jedno do pobierania danych, drugie do przetwarzania; dane zapisywane w pliku o określonym formacie
 
+* Side scroller
 
+  - W. Kowalczewska: podobne do Flappy Bird
