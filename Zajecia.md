@@ -13,7 +13,7 @@ Konsultacje odbędą się na wydziale MIM UW w pokoju 5460.
 
 ## Egzamin
 
-Termin egzaminu to 14 czerwca (środa), w godz. 16-19.
+Termin egzaminu to 14 czerwca (środa), w godz. 18-21 (uwaga na zmianę).
 
 Na [[odpowiedniej stronie|egzamin]] znajdą Państwo wymagania egzaminacyjne.
 
